@@ -28,7 +28,7 @@ The system is designed to detect abnormal conditions and provide alerts through 
 
 ## 🔌 Project Prototype
 
-![IoT Smart Health and Fire Safety Monitoring System](iot.jpeg)
+![IoT Smart Health and Fire Safety Monitoring System](IOT.jpeg)
 
 ## 📚 Technologies Used
 
